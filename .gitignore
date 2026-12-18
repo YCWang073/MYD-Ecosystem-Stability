@@ -1,0 +1,33 @@
+# Local data and generated products
+submission_tools/
+res/
+data/
+outputs/
+*.nc
+*.nc4
+*.tif
+*.tiff
+*.grib
+*.grb
+*.pkl
+*.pickle
+*.h5
+*.hdf
+*.csv
+*.parquet
+*.feather
+
+# Python and notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Local paths, IDE files, and logs
+.env
+.idea/
+.vscode/
+*.log
+

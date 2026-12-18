@@ -1,0 +1,17 @@
+numpy
+pandas
+xarray
+netCDF4
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+rasterio
+rioxarray
+cartopy
+jupyter
+tqdm
+h5py
+patsy
+pyproj
